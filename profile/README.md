@@ -8,12 +8,12 @@
 
 > The scaffolding toolkit for the [V programming language](https://vlang.io), by a V core team member, built alongside [Create Node App](https://github.com/Create-Node-App).
 
-[![Release](https://img.shields.io/github/v/release/Create-Vlang-App/create-vlang-app?filter=create-vlang-app%40*&style=flat-square&label=Release)](https://github.com/Create-Vlang-App/create-vlang-app/releases/tag/create-vlang-app%400.1.0)
+[![Release](https://img.shields.io/github/v/release/Create-Vlang-App/create-vlang-app?filter=create-vlang-app%40*&style=flat-square&label=Release)](https://github.com/Create-Vlang-App/create-vlang-app/releases/latest)
 [![V](https://img.shields.io/badge/V-0.5%2B-4B6EAF?style=flat-square)](https://vlang.io)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/Create-Vlang-App/create-vlang-app/blob/main/LICENSE)
 [![Discord](https://img.shields.io/discord/1527933660764831825?style=flat-square&label=Discord&logo=discord&logoColor=white)](https://discord.gg/bR5VyATgka)
 
-[CLI](https://github.com/Create-Vlang-App/create-vlang-app) · [Templates](https://github.com/Create-Vlang-App/cva-templates) · [Website](https://create-awesome-vlang-app.vercel.app) · [Release 0.1.0](https://github.com/Create-Vlang-App/create-vlang-app/releases/tag/create-vlang-app%400.1.0)
+[CLI](https://github.com/Create-Vlang-App/create-vlang-app) · [Templates](https://github.com/Create-Vlang-App/cva-templates) · [Website](https://create-awesome-vlang-app.vercel.app) · [Latest Release](https://github.com/Create-Vlang-App/create-vlang-app/releases/latest)
 
 </div>
 
@@ -47,8 +47,8 @@ This project is maintained by [Ulises Jeremias](https://github.com/ulises-jeremi
 
 | Project | Description |
 |---------|-------------|
-| [vlang/vsl](https://github.com/vlang/vsl) | V Scientific Library: linear algebra, stats, optimization |
-| [vlang/vtl](https://github.com/vlang/vtl) | V Tensor Library: n-dimensional tensors for V |
+| [vlang-science/vsl](https://github.com/vlang-science/vsl) | V Scientific Library: linear algebra, stats, optimization |
+| [vlang-science/vtl](https://github.com/vlang-science/vtl) | V Tensor Library: n-dimensional tensors for V |
 | [ulises-jeremias/rxv](https://github.com/ulises-jeremias/rxv) | Reactive Extensions for V |
 | [vlang/setup-v](https://github.com/vlang/setup-v) | GitHub Action to set up V in CI workflows |
 
@@ -79,7 +79,7 @@ Catalog: [cva-templates](https://github.com/Create-Vlang-App/cva-templates)
 
 ## Status
 
-**Shipped**: CLI Release [`create-vlang-app@0.1.0`](https://github.com/Create-Vlang-App/create-vlang-app/releases/tag/create-vlang-app%400.1.0) (linux amd64) and the official template bank are available. VPM and additional OS assets continue to land in follow-up releases.
+**Shipped**: CLI Release [`create-vlang-app@0.2.3`](https://github.com/Create-Vlang-App/create-vlang-app/releases/latest) (Linux, macOS, and Windows binaries) and the official template bank are available. VPM and additional installation channels continue to expand in follow-up releases.
 
 Docs & catalog:
 
@@ -129,5 +129,5 @@ Made with [contrib.rocks](https://contrib.rocks).
 |-----|-------|--------|
 | [Create-Node-App](https://github.com/Create-Node-App) | Node.js, TypeScript | ✅ Production |
 | [Create-Python-App](https://github.com/Create-Python-App) | Python | ✅ Production |
-| [Create-Vlang-App](https://github.com/Create-Vlang-App) | V language | ✅ Shipped (`0.1.0`) |
+| [Create-Vlang-App](https://github.com/Create-Vlang-App) | V language | ✅ Shipped (`0.2.3`) |
 | [Create-Rust-App](https://github.com/Create-Rust-App) | Rust | ✅ Shipped (`0.4.0`) |
