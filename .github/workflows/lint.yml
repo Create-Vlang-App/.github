@@ -1,0 +1,56 @@
+name: Lint
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    name: Lint
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Validate YAML files
+        run: |
+          set -euo pipefail
+          git ls-files '*.yml' '*.yaml' | while IFS= read -r file; do
+            ruby -e 'require "yaml"; YAML.safe_load_file(ARGV[0])' "$file"
+            echo "YAML OK: $file"
+          done
+
+      - name: Validate action SHA pinning
+        run: |
+          set -euo pipefail
+          ruby -e '
+            Dir.glob(".github/workflows/*.{yml,yaml}").sort.each do |wf|
+              File.readlines(wf, chomp: true).each_with_index do |line, idx|
+                next unless line =~ /^\s*(?:-\s+)?uses:\s*([^\s#]+)(.*)$/
+                ref, comment = Regexp.last_match(1), Regexp.last_match(2)
+                next if ref.start_with?("./", "docker://")
+                unless ref =~ /@[0-9a-f]{40}$/ && comment =~ /#\s*v\d+/
+                  abort("#{wf}:#{idx + 1}: action must be pinned to a 40-char SHA with # vX.Y.Z comment (#{line.strip})")
+                end
+              end
+              puts "Action pins OK: #{wf}"
+            end
+          '
+
+      - name: Validate markdown, SVG, and community files
+        run: |
+          set -euo pipefail
+          for path in profile/README.md profile/banner.svg SECURITY.md CODE_OF_CONDUCT.md CODEOWNERS FUNDING.yml .github/CODEOWNERS .github/PULL_REQUEST_TEMPLATE.md .github/dependabot.yml; do
+            test -s "$path" || { echo "::error::$path is missing or empty"; exit 1; }
+          done
+          python3 -c 'import xml.etree.ElementTree as ET; ET.parse("profile/banner.svg")'
+          if grep -En 'create-vlang-app@0\.1\.0|Release 0\.1\.0|github\.com/vlang/v[st]l\b' profile/README.md; then
+            echo "::error::Stale 0.1.0 or vlang/vsl|vtl reference found in profile/README.md"
+            exit 1
+          fi
+          echo "Repository health checks passed"
