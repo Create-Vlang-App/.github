@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1280" height="400" viewBox="0 0 1280 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="cva-banner-title cva-banner-desc">
+  <title id="cva-banner-title">Create Vlang App</title>
+  <desc id="cva-banner-desc">Create Vlang App wide banner — One command. Any V stack. CLI v0.2.4, Vulpi Desktop v0.14.0, Web, CLI, Libraries, and Scientific V templates.</desc>
+  <defs>
+    <linearGradient id="bn-bg" x1="0" y1="0" x2="1280" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1324"/>
+      <stop offset="55%" stop-color="#132242"/>
+      <stop offset="100%" stop-color="#0D334D"/>
+    </linearGradient>
+    <linearGradient id="bn-border" x1="0" y1="0" x2="1280" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#4A7EC2" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.6"/>
+    </linearGradient>
+    <pattern id="bn-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#93C5FD" stroke-opacity="0.08"/>
+    </pattern>
+    <linearGradient id="bn-v-left" x1="15%" y1="10%" x2="80%" y2="95%">
+      <stop offset="0%" stop-color="#6AA0E0"/>
+      <stop offset="100%" stop-color="#35629E"/>
+    </linearGradient>
+    <linearGradient id="bn-v-right" x1="85%" y1="10%" x2="20%" y2="95%">
+      <stop offset="0%" stop-color="#486891"/>
+      <stop offset="100%" stop-color="#283F5E"/>
+    </linearGradient>
+    <linearGradient id="bn-blueprint" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="bn-amber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="bn-fur" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#7B93B3"/>
+      <stop offset="100%" stop-color="#4D6688"/>
+    </linearGradient>
+    <linearGradient id="bn-cream" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#EDE4D3"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Crisp blueprint card background -->
+  <rect width="1280" height="400" rx="20" fill="url(#bn-bg)"/>
+  <rect width="1280" height="400" rx="20" fill="url(#bn-grid)"/>
+  <rect x="1.5" y="1.5" width="1277" height="397" rx="19" stroke="url(#bn-border)" stroke-width="2" fill="none"/>
+
+  <!-- Subtle architectural drafting accents on right -->
+  <g stroke="#38BDF8" stroke-opacity="0.14" stroke-width="1.5" fill="none">
+    <circle cx="1135" cy="200" r="145" stroke-dasharray="8 6"/>
+    <circle cx="1135" cy="200" r="95"/>
+    <line x1="960" y1="200" x2="1280" y2="200"/>
+    <line x1="1135" y1="25" x2="1135" y2="375"/>
+  </g>
+
+  <!-- Emblem mark on left -->
+  <g transform="translate(54, 48) scale(0.58)">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="256" cy="256" r="218" stroke="#64748B" stroke-opacity="0.32" stroke-width="3" stroke-dasharray="10 8"/>
+      <path d="M92 132 V92 H132" stroke="url(#bn-blueprint)" stroke-width="6"/>
+      <path d="M420 132 V92 H380" stroke="url(#bn-blueprint)" stroke-width="6"/>
+      <path d="M92 380 V420 H132" stroke="url(#bn-blueprint)" stroke-width="6"/>
+      <path d="M420 380 V420 H380" stroke="url(#bn-blueprint)" stroke-width="6"/>
+    </g>
+    <rect x="74" y="216" width="54" height="54" rx="12" fill="url(#bn-blueprint)" stroke="#0F172A" stroke-width="3"/>
+    <rect x="86" y="228" width="14" height="14" rx="3" fill="#E0F2FE"/>
+    <rect x="104" y="228" width="12" height="12" rx="3" fill="#BAE6FD" fill-opacity="0.75"/>
+    <rect x="86" y="246" width="30" height="10" rx="3" fill="#E0F2FE" fill-opacity="0.85"/>
+    <rect x="384" y="216" width="54" height="54" rx="12" fill="url(#bn-amber)" stroke="#0F172A" stroke-width="3"/>
+    <path d="M411 230 V256 M398 243 H424" stroke="#FFFBEB" stroke-width="5.5" stroke-linecap="round"/>
+
+    <path d="M376 154 L276 426 H232 L318 154 Z" fill="url(#bn-v-right)" stroke="#0F172A" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M136 154 L236 426 H276 L196 154 Z" fill="url(#bn-v-left)" stroke="#0F172A" stroke-width="3.5" stroke-linejoin="round"/>
+    <polygon points="234,404 256,436 278,404 256,388" fill="url(#bn-blueprint)" stroke="#0F172A" stroke-width="3" stroke-linejoin="round"/>
+
+    <path d="M196 130 L182 72 L226 102 Z" fill="url(#bn-fur)" stroke="#0F172A" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M196 120 L190 86 L216 104 Z" fill="#FDE68A"/>
+    <path d="M316 130 L330 72 L286 102 Z" fill="url(#bn-fur)" stroke="#0F172A" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M316 120 L322 86 L296 104 Z" fill="#FDE68A"/>
+    <path d="M188 144 C188 106 218 88 256 88 C294 88 324 106 324 144 C324 178 294 204 256 204 C218 204 188 178 188 144 Z" fill="url(#bn-fur)" stroke="#0F172A" stroke-width="3.5"/>
+    <path d="M198 156 C198 134 220 124 256 124 C292 124 314 134 314 156 C314 184 288 202 256 202 C224 202 198 184 198 156 Z" fill="url(#bn-cream)"/>
+    <path d="M236 104 L256 124 L276 104" fill="none" stroke="#FBBF24" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="230" cy="144" r="10.5" fill="#0F172A"/>
+    <circle cx="227" cy="140" r="3.5" fill="#FFFFFF"/>
+    <circle cx="282" cy="144" r="10.5" fill="#0F172A"/>
+    <circle cx="279" cy="140" r="3.5" fill="#FFFFFF"/>
+    <path d="M247 162 C247 157 265 157 265 162 C265 167 259 172 256 172 C253 172 247 167 247 162 Z" fill="#1E293B"/>
+    <path d="M244 178 Q256 187 268 178" fill="none" stroke="#1E293B" stroke-width="3.2" stroke-linecap="round"/>
+    <ellipse cx="204" cy="196" rx="14" ry="10" fill="url(#bn-cream)" stroke="#0F172A" stroke-width="3"/>
+    <ellipse cx="308" cy="196" rx="14" ry="10" fill="url(#bn-cream)" stroke="#0F172A" stroke-width="3"/>
+  </g>
+
+  <!-- Typography & command pill -->
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif">
+    <rect x="372" y="64" width="290" height="32" rx="16" fill="#0EA5E9" fill-opacity="0.16" stroke="#38BDF8" stroke-opacity="0.55"/>
+    <text x="517" y="85" text-anchor="middle" fill="#BAE6FD" font-size="13" font-weight="700" letter-spacing="0.8">V-NATIVE SCAFFOLDING · v0.2.4</text>
+
+    <text x="372" y="168" fill="#F8FAFC" font-size="60" font-weight="800" letter-spacing="-1.5">Create Vlang App</text>
+    <text x="372" y="212" fill="#CBD5E1" font-size="24" font-weight="500">One command. Any V stack.</text>
+
+    <!-- CLI snippet badge -->
+    <rect x="372" y="236" width="668" height="46" rx="10" fill="#0F172A" fill-opacity="0.88" stroke="#334155"/>
+    <text x="394" y="265" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15.5" font-weight="700">$</text>
+    <text x="414" y="265" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15.5">create-vlang-app my-app --template vulpi --addons vulpi-react</text>
+
+    <!-- Stack pills -->
+    <text x="372" y="328" fill="#94A3B8" font-size="16" font-weight="500">Vulpi Desktop v0.14.0  ·  veb Web  ·  CLI  ·  Libraries  ·  vsl / vtl / rxv</text>
+  </g>
+</svg>

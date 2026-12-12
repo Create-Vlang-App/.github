@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="cva-logo-title cva-logo-desc">
+  <title id="cva-logo-title">Create Vlang App</title>
+  <desc id="cva-logo-desc">Create Vlang App emblem: a geometric V-language scaffolding rig with modular template and addon blocks and a minimalist Veasel mascot on a transparent background.</desc>
+  <defs>
+    <linearGradient id="cva-v-left" x1="15%" y1="10%" x2="80%" y2="95%">
+      <stop offset="0%" stop-color="#6AA0E0"/>
+      <stop offset="55%" stop-color="#4A7EC2"/>
+      <stop offset="100%" stop-color="#35629E"/>
+    </linearGradient>
+    <linearGradient id="cva-v-right" x1="85%" y1="10%" x2="20%" y2="95%">
+      <stop offset="0%" stop-color="#486891"/>
+      <stop offset="100%" stop-color="#283F5E"/>
+    </linearGradient>
+    <linearGradient id="cva-blueprint" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="cva-amber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="cva-fur" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#7B93B3"/>
+      <stop offset="100%" stop-color="#4D6688"/>
+    </linearGradient>
+    <linearGradient id="cva-cream" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#EDE4D3"/>
+    </linearGradient>
+    <filter id="cva-shadow" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.20"/>
+    </filter>
+  </defs>
+
+  <!-- Precision architectural scaffolding frame (light & dark safe) -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Outer subtle blueprint ring -->
+    <circle cx="256" cy="256" r="218" stroke="#64748B" stroke-opacity="0.28" stroke-width="2.5" stroke-dasharray="10 8"/>
+    <!-- Corner drafting brackets -->
+    <path d="M92 132 V92 H132" stroke="url(#cva-blueprint)" stroke-width="6"/>
+    <path d="M420 132 V92 H380" stroke="url(#cva-blueprint)" stroke-width="6"/>
+    <path d="M92 380 V420 H132" stroke="url(#cva-blueprint)" stroke-width="6"/>
+    <path d="M420 380 V420 H380" stroke="url(#cva-blueprint)" stroke-width="6"/>
+    <!-- Horizontal truss struts connecting modular blocks to V -->
+    <line x1="128" y1="243" x2="178" y2="243" stroke="#38BDF8" stroke-width="4" stroke-opacity="0.75"/>
+    <line x1="334" y1="243" x2="384" y2="243" stroke="#F59E0B" stroke-width="4" stroke-opacity="0.75"/>
+  </g>
+
+  <!-- Interlocking modular template/addon blocks behind the V -->
+  <g filter="url(#cva-shadow)">
+    <!-- Left modular block (Template) -->
+    <rect x="74" y="216" width="54" height="54" rx="12" fill="url(#cva-blueprint)" stroke="#1E293B" stroke-width="3"/>
+    <rect x="86" y="228" width="14" height="14" rx="3" fill="#E0F2FE"/>
+    <rect x="104" y="228" width="12" height="12" rx="3" fill="#BAE6FD" fill-opacity="0.75"/>
+    <rect x="86" y="246" width="30" height="10" rx="3" fill="#E0F2FE" fill-opacity="0.85"/>
+
+    <!-- Right modular block (Addon) -->
+    <rect x="384" y="216" width="54" height="54" rx="12" fill="url(#cva-amber)" stroke="#1E293B" stroke-width="3"/>
+    <path d="M411 230 V256 M398 243 H424" stroke="#FFFBEB" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Faceted V-language scaffold mark -->
+  <g filter="url(#cva-shadow)">
+    <!-- Right arm (deeper slate-blue) -->
+    <path d="M376 154 L276 426 H232 L318 154 Z" fill="url(#cva-v-right)" stroke="#1E293B" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Left arm (bright V-cobalt) -->
+    <path d="M136 154 L236 426 H276 L196 154 Z" fill="url(#cva-v-left)" stroke="#1E293B" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Crisp inner highlight facet on left arm -->
+    <path d="M150 162 L188 162 L252 384 L239 406 Z" fill="#93C5FD" fill-opacity="0.22"/>
+    <!-- Bottom keystone joint -->
+    <polygon points="234,404 256,436 278,404 256,388" fill="url(#cva-blueprint)" stroke="#1E293B" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Minimalist geometric Veasel perched at the V cradle -->
+  <g filter="url(#cva-shadow)">
+    <!-- Left & Right Ears -->
+    <path d="M196 130 L182 72 L226 102 Z" fill="url(#cva-fur)" stroke="#1E293B" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M196 120 L190 86 L216 104 Z" fill="#FDE68A"/>
+    <path d="M316 130 L330 72 L286 102 Z" fill="url(#cva-fur)" stroke="#1E293B" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M316 120 L322 86 L296 104 Z" fill="#FDE68A"/>
+
+    <!-- Head silhouette -->
+    <path d="M188 144 C188 106 218 88 256 88 C294 88 324 106 324 144 C324 178 294 204 256 204 C218 204 188 178 188 144 Z" fill="url(#cva-fur)" stroke="#1E293B" stroke-width="3.5"/>
+
+    <!-- Cream muzzle & cheeks -->
+    <path d="M198 156 C198 134 220 124 256 124 C292 124 314 134 314 156 C314 184 288 202 256 202 C224 202 198 184 198 156 Z" fill="url(#cva-cream)"/>
+
+    <!-- Subtle V-chevron brow badge -->
+    <path d="M236 104 L256 124 L276 104" fill="none" stroke="#FBBF24" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Safety / drafting goggle strap & lenses resting on brow? No, crisp expressive eyes! -->
+    <circle cx="230" cy="144" r="10.5" fill="#0F172A"/>
+    <circle cx="227" cy="140" r="3.5" fill="#FFFFFF"/>
+    <circle cx="282" cy="144" r="10.5" fill="#0F172A"/>
+    <circle cx="279" cy="140" r="3.5" fill="#FFFFFF"/>
+
+    <!-- Cheek warmth -->
+    <ellipse cx="212" cy="162" rx="8" ry="5" fill="#FCA5A5" fill-opacity="0.55"/>
+    <ellipse cx="300" cy="162" rx="8" ry="5" fill="#FCA5A5" fill-opacity="0.55"/>
+
+    <!-- Nose & friendly smile -->
+    <path d="M247 162 C247 157 265 157 265 162 C265 167 259 172 256 172 C253 172 247 167 247 162 Z" fill="#1E293B"/>
+    <path d="M244 178 Q256 187 268 178" fill="none" stroke="#1E293B" stroke-width="3.2" stroke-linecap="round"/>
+
+    <!-- Tiny paws gripping the V scaffold rim -->
+    <ellipse cx="204" cy="196" rx="14" ry="10" fill="url(#cva-cream)" stroke="#1E293B" stroke-width="3"/>
+    <ellipse cx="308" cy="196" rx="14" ry="10" fill="url(#cva-cream)" stroke="#1E293B" stroke-width="3"/>
+  </g>
+</svg>

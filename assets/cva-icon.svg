@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="cva-icon-title cva-icon-desc">
+  <title id="cva-icon-title">Create Vlang App Icon</title>
+  <desc id="cva-icon-desc">Square app and organization avatar icon for Create Vlang App.</desc>
+  <defs>
+    <linearGradient id="cva-icon-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#172554"/>
+      <stop offset="100%" stop-color="#0C4A6E"/>
+    </linearGradient>
+    <linearGradient id="cva-icon-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#4A7EC2"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <pattern id="cva-icon-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#93C5FD" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="cva-v-left" x1="15%" y1="10%" x2="80%" y2="95%">
+      <stop offset="0%" stop-color="#6AA0E0"/>
+      <stop offset="55%" stop-color="#4A7EC2"/>
+      <stop offset="100%" stop-color="#35629E"/>
+    </linearGradient>
+    <linearGradient id="cva-v-right" x1="85%" y1="10%" x2="20%" y2="95%">
+      <stop offset="0%" stop-color="#486891"/>
+      <stop offset="100%" stop-color="#283F5E"/>
+    </linearGradient>
+    <linearGradient id="cva-blueprint" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="cva-amber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="cva-fur" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#7B93B3"/>
+      <stop offset="100%" stop-color="#4D6688"/>
+    </linearGradient>
+    <linearGradient id="cva-cream" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#EDE4D3"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded-square architectural blueprint badge -->
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="url(#cva-icon-bg)"/>
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="url(#cva-icon-grid)"/>
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="none" stroke="url(#cva-icon-border)" stroke-width="6"/>
+
+  <!-- Centered scaled emblem -->
+  <g transform="translate(36, 36) scale(0.86)">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M92 132 V92 H132" stroke="url(#cva-blueprint)" stroke-width="6"/>
+      <path d="M420 132 V92 H380" stroke="url(#cva-blueprint)" stroke-width="6"/>
+      <path d="M92 380 V420 H132" stroke="url(#cva-blueprint)" stroke-width="6"/>
+      <path d="M420 380 V420 H380" stroke="url(#cva-blueprint)" stroke-width="6"/>
+      <line x1="128" y1="243" x2="178" y2="243" stroke="#38BDF8" stroke-width="4" stroke-opacity="0.8"/>
+      <line x1="334" y1="243" x2="384" y2="243" stroke="#F59E0B" stroke-width="4" stroke-opacity="0.8"/>
+    </g>
+
+    <rect x="74" y="216" width="54" height="54" rx="12" fill="url(#cva-blueprint)" stroke="#0F172A" stroke-width="3"/>
+    <rect x="86" y="228" width="14" height="14" rx="3" fill="#E0F2FE"/>
+    <rect x="104" y="228" width="12" height="12" rx="3" fill="#BAE6FD" fill-opacity="0.75"/>
+    <rect x="86" y="246" width="30" height="10" rx="3" fill="#E0F2FE" fill-opacity="0.85"/>
+
+    <rect x="384" y="216" width="54" height="54" rx="12" fill="url(#cva-amber)" stroke="#0F172A" stroke-width="3"/>
+    <path d="M411 230 V256 M398 243 H424" stroke="#FFFBEB" stroke-width="5.5" stroke-linecap="round"/>
+
+    <path d="M376 154 L276 426 H232 L318 154 Z" fill="url(#cva-v-right)" stroke="#0F172A" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M136 154 L236 426 H276 L196 154 Z" fill="url(#cva-v-left)" stroke="#0F172A" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M150 162 L188 162 L252 384 L239 406 Z" fill="#93C5FD" fill-opacity="0.22"/>
+    <polygon points="234,404 256,436 278,404 256,388" fill="url(#cva-blueprint)" stroke="#0F172A" stroke-width="3" stroke-linejoin="round"/>
+
+    <path d="M196 130 L182 72 L226 102 Z" fill="url(#cva-fur)" stroke="#0F172A" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M196 120 L190 86 L216 104 Z" fill="#FDE68A"/>
+    <path d="M316 130 L330 72 L286 102 Z" fill="url(#cva-fur)" stroke="#0F172A" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M316 120 L322 86 L296 104 Z" fill="#FDE68A"/>
+
+    <path d="M188 144 C188 106 218 88 256 88 C294 88 324 106 324 144 C324 178 294 204 256 204 C218 204 188 178 188 144 Z" fill="url(#cva-fur)" stroke="#0F172A" stroke-width="3.5"/>
+    <path d="M198 156 C198 134 220 124 256 124 C292 124 314 134 314 156 C314 184 288 202 256 202 C224 202 198 184 198 156 Z" fill="url(#cva-cream)"/>
+    <path d="M236 104 L256 124 L276 104" fill="none" stroke="#FBBF24" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <circle cx="230" cy="144" r="10.5" fill="#0F172A"/>
+    <circle cx="227" cy="140" r="3.5" fill="#FFFFFF"/>
+    <circle cx="282" cy="144" r="10.5" fill="#0F172A"/>
+    <circle cx="279" cy="140" r="3.5" fill="#FFFFFF"/>
+    <ellipse cx="212" cy="162" rx="8" ry="5" fill="#FCA5A5" fill-opacity="0.55"/>
+    <ellipse cx="300" cy="162" rx="8" ry="5" fill="#FCA5A5" fill-opacity="0.55"/>
+    <path d="M247 162 C247 157 265 157 265 162 C265 167 259 172 256 172 C253 172 247 167 247 162 Z" fill="#1E293B"/>
+    <path d="M244 178 Q256 187 268 178" fill="none" stroke="#1E293B" stroke-width="3.2" stroke-linecap="round"/>
+
+    <ellipse cx="204" cy="196" rx="14" ry="10" fill="url(#cva-cream)" stroke="#0F172A" stroke-width="3"/>
+    <ellipse cx="308" cy="196" rx="14" ry="10" fill="url(#cva-cream)" stroke="#0F172A" stroke-width="3"/>
+  </g>
+</svg>
