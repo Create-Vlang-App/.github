@@ -45,7 +45,7 @@ Then scaffold any V stack with one command:
 # Interactive mode
 create-vlang-app my-app
 
-# Vulpi cross-platform desktop app (pinned to Vulpi v0.14.0) + React preset & storage/fs
+# Vulpi cross-platform desktop app (pinned to Vulpi v0.16.0) + React preset & storage/fs
 create-vlang-app my-desktop --template vulpi --addons vulpi-react vulpi-storage-fs
 
 # Web server (veb) + Docker + setup-v CI
@@ -62,7 +62,7 @@ All starters and overlays live in [`Create-Vlang-App/cva-templates`](https://git
 
 | Template | Stack | Highlights |
 |----------|-------|------------|
-| [`vulpi`](https://github.com/Create-Vlang-App/cva-templates/tree/main/templates/vulpi) | **Vulpi v0.14.0** desktop | Native OS webviews (WebKitGTK 4.1, WKWebView, WebView2), typed IPC, deny-by-default capabilities |
+| [`vulpi`](https://github.com/Create-Vlang-App/cva-templates/tree/main/templates/vulpi) | **Vulpi v0.16.0** desktop | Native OS webviews (WebKitGTK 4.1, WKWebView, WebView2), typed IPC, deny-by-default capabilities |
 | [`web-server`](https://github.com/Create-Vlang-App/cva-templates/tree/main/templates/web-server) | `veb` HTTP server | Structured routing, health module, tests, optional static assets (`veb-static-files`) |
 | [`cli-app`](https://github.com/Create-Vlang-App/cva-templates/tree/main/templates/cli-app) | `cli` + `os` | Flag parsing, subcommands, operator-friendly CLI structure |
 | [`library-starter`](https://github.com/Create-Vlang-App/cva-templates/tree/main/templates/library-starter) | Publishable V module | `v.mod`-first package layout with examples and `v test` suite |
